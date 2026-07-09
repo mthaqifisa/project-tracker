@@ -1,0 +1,373 @@
+{
+  "project_name": "Day4 of Training",
+  "settings": {
+    "scopes": [
+      {
+        "name": "Common Data Model",
+        "color": "#3b82f6"
+      },
+      {
+        "name": "Data Quality and Reconciliations",
+        "color": "#8b5cf6"
+      },
+      {
+        "name": "Analysis Dashboards",
+        "color": "#10b981"
+      }
+    ],
+    "statuses": [
+      "Not Started",
+      "In Progress",
+      "Done",
+      "Blocked"
+    ],
+    "priorities": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "person_colors": [
+      {
+        "resource_id": "074d2073-4903-423f-b07d-9b46da39e96c",
+        "color": "#3b82f6"
+      },
+      {
+        "resource_id": "9b3c92fb-4c49-47d5-8126-2d20b2b0b893",
+        "color": "#ef4444"
+      },
+      {
+        "resource_id": "af8c5c70-634f-4e2b-8655-3d912f3ac7fd",
+        "color": "#10b981"
+      },
+      {
+        "resource_id": "a52d9ee6-8e25-405d-9f2b-d55f9e5ec308",
+        "color": "#f59e0b"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "9b3c92fb-4c49-47d5-8126-2d20b2b0b893",
+      "name": "Morgan Daniels",
+      "location": "Kuala Lumpur",
+      "timezone": "GMT+8",
+      "skills": "Development; Design Thinking; Deployment",
+      "interests": "Innovative, wants more testing experience",
+      "remarks": "Flexible hours, best-solution oriented"
+    },
+    {
+      "id": "a52d9ee6-8e25-405d-9f2b-d55f9e5ec308",
+      "name": "Priya Singh",
+      "location": "Bangalore",
+      "timezone": "GMT+5:30",
+      "skills": "Development; Testing; Deployment",
+      "interests": "Detail-oriented, wants more business exposure",
+      "remarks": "Technical bg, prefers early start"
+    },
+    {
+      "id": "af8c5c70-634f-4e2b-8655-3d912f3ac7fd",
+      "name": "Olu Ibrahim",
+      "location": "Kuala Lumpur",
+      "timezone": "GMT+8",
+      "skills": "Software Knowledge; Market Knowledge; Contract Negotiation; Design Thinking",
+      "interests": "Big picture, wants more technical exposure",
+      "remarks": "Idea-oriented, sticks to normal hours"
+    },
+    {
+      "id": "074d2073-4903-423f-b07d-9b46da39e96c",
+      "name": "Jane Doe",
+      "location": "Kuala Lumpur",
+      "timezone": "GMT+8",
+      "skills": "Data Analysis; Reporting; ETL Design; SQL",
+      "interests": "Wants team overlap + leadership opportunity",
+      "remarks": "Data Analyst, balanced business+technical"
+    }
+  ],
+  "activities": [
+    {
+      "id": "5930c214-5ff7-4548-8908-19698f23767d",
+      "name": "Data Ingestion",
+      "scope": "Common Data Model",
+      "status": "Done",
+      "priority": "High",
+      "pct_complete": 100,
+      "remarks": "Actuals: 11 MD (over plan by 1 MD). Ended 12-Jul (timeline variance +3 days)."
+    },
+    {
+      "id": "312e8450-bb27-46ba-8f9a-d7f3fad9812e",
+      "name": "Create Priority Data Models",
+      "scope": "Common Data Model",
+      "status": "Done",
+      "priority": "High",
+      "pct_complete": 100,
+      "remarks": "Completed on time and on budget (10/10 MD)."
+    },
+    {
+      "id": "e02d99f6-7803-40f2-b8dd-a27b83ec6db6",
+      "name": "Create Remaining Data Models",
+      "scope": "Common Data Model",
+      "status": "In Progress",
+      "priority": "Medium",
+      "pct_complete": 38,
+      "remarks": "Actuals 5 MD + ETC 8 MD = EAC 13 MD (over budget by 3 MD)."
+    },
+    {
+      "id": "f4d760eb-dd0a-47e1-82b4-ab039f64282c",
+      "name": "Set Up Data Quality Checks",
+      "scope": "Data Quality and Reconciliations",
+      "status": "Done",
+      "priority": "High",
+      "pct_complete": 100,
+      "remarks": "Completed on time and on budget (20/20 MD). Joint effort Priya + Olu."
+    },
+    {
+      "id": "d471b4ed-fa8b-4238-8d01-b0d0f36d4224",
+      "name": "Create Reconciliations Reports",
+      "scope": "Data Quality and Reconciliations",
+      "status": "In Progress",
+      "priority": "Medium",
+      "pct_complete": 50,
+      "remarks": "Actuals 5 MD + ETC 5 MD = EAC 10 MD (on budget). Priya leading."
+    },
+    {
+      "id": "20a617d3-7929-4b2e-909b-d802dbfeab5c",
+      "name": "Test Reconciliations Reports",
+      "scope": "Data Quality and Reconciliations",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "bc2dbf6c-a28c-48cd-9c8a-5e95c4c516f7",
+      "name": "Maintain as new Data Models are finalized",
+      "scope": "Data Quality and Reconciliations",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": "Ongoing maintenance task as new Data Models drop in."
+    },
+    {
+      "id": "47ae13e3-d896-4d64-a223-8dc2e67b925f",
+      "name": "Create Data Exploration Dashboards",
+      "scope": "Analysis Dashboards",
+      "status": "In Progress",
+      "priority": "Medium",
+      "pct_complete": 89,
+      "remarks": "Actuals 16 MD + ETC 2 MD = EAC 18 MD (over budget by 8 MD - scope expanded)."
+    },
+    {
+      "id": "b1d7b56d-0cd3-4d07-9829-3b9602f4b230",
+      "name": "Create MVP Priority Dashboards",
+      "scope": "Analysis Dashboards",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": "Pair work Jane + Olu (each 10 MD)."
+    },
+    {
+      "id": "d212d263-19f5-4e67-b831-9b338c033aba",
+      "name": "Industrialize Priority Dashboards (Wave 1)",
+      "scope": "Analysis Dashboards",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": "First industrialization wave."
+    },
+    {
+      "id": "1be794f6-cb8c-46c1-873e-41c557766447",
+      "name": "Create MVP Remaining Dashboards",
+      "scope": "Analysis Dashboards",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": "Pair work Jane + Olu (each 10 MD)."
+    },
+    {
+      "id": "007d63be-8a98-4dce-8b8f-9100bfe9ea88",
+      "name": "Industrialize Priority Dashboards (Wave 2)",
+      "scope": "Analysis Dashboards",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": "Second industrialization wave."
+    }
+  ],
+  "assignments": [
+    {
+      "id": "737d26d6-7917-4aa5-ae94-f94000b4d541",
+      "activity_id": "5930c214-5ff7-4548-8908-19698f23767d",
+      "remarks": "Lead: Morgan Daniels",
+      "allocations": [
+        {
+          "resource_id": "9b3c92fb-4c49-47d5-8126-2d20b2b0b893",
+          "mandays": 10,
+          "start_date": "2026-06-28",
+          "end_date": "2026-07-10"
+        }
+      ]
+    },
+    {
+      "id": "38400bdd-1fb1-4a66-95d7-82d4800baebf",
+      "activity_id": "312e8450-bb27-46ba-8f9a-d7f3fad9812e",
+      "remarks": "Lead: Morgan Daniels",
+      "allocations": [
+        {
+          "resource_id": "9b3c92fb-4c49-47d5-8126-2d20b2b0b893",
+          "mandays": 10,
+          "start_date": "2026-07-12",
+          "end_date": "2026-07-24"
+        }
+      ]
+    },
+    {
+      "id": "f0130479-ab17-4aad-9de0-ff6585326909",
+      "activity_id": "e02d99f6-7803-40f2-b8dd-a27b83ec6db6",
+      "remarks": "Lead: Morgan Daniels",
+      "allocations": [
+        {
+          "resource_id": "9b3c92fb-4c49-47d5-8126-2d20b2b0b893",
+          "mandays": 10,
+          "start_date": "2026-07-26",
+          "end_date": "2026-08-07"
+        }
+      ]
+    },
+    {
+      "id": "0a45c4c6-b96f-4edd-8b52-14cfb80ddbfb",
+      "activity_id": "f4d760eb-dd0a-47e1-82b4-ab039f64282c",
+      "remarks": "Lead: Priya Singh | Joint with Olu Ibrahim (equal split)",
+      "allocations": [
+        {
+          "resource_id": "a52d9ee6-8e25-405d-9f2b-d55f9e5ec308",
+          "mandays": 10.0,
+          "start_date": "2026-07-12",
+          "end_date": "2026-07-24"
+        },
+        {
+          "resource_id": "af8c5c70-634f-4e2b-8655-3d912f3ac7fd",
+          "mandays": 10.0,
+          "start_date": "2026-07-12",
+          "end_date": "2026-07-24"
+        }
+      ]
+    },
+    {
+      "id": "c2c12880-c343-4a6c-b164-c1932b7e474d",
+      "activity_id": "d471b4ed-fa8b-4238-8d01-b0d0f36d4224",
+      "remarks": "Lead: Priya Singh",
+      "allocations": [
+        {
+          "resource_id": "a52d9ee6-8e25-405d-9f2b-d55f9e5ec308",
+          "mandays": 10,
+          "start_date": "2026-07-26",
+          "end_date": "2026-08-07"
+        }
+      ]
+    },
+    {
+      "id": "a4665339-c23a-467a-9ce2-e24704155729",
+      "activity_id": "20a617d3-7929-4b2e-909b-d802dbfeab5c",
+      "remarks": "Lead: Priya Singh",
+      "allocations": [
+        {
+          "resource_id": "a52d9ee6-8e25-405d-9f2b-d55f9e5ec308",
+          "mandays": 10,
+          "start_date": "2026-08-09",
+          "end_date": "2026-08-21"
+        }
+      ]
+    },
+    {
+      "id": "67b5c273-d9b8-4b92-80b7-230b96417443",
+      "activity_id": "bc2dbf6c-a28c-48cd-9c8a-5e95c4c516f7",
+      "remarks": "Lead: Priya Singh",
+      "allocations": [
+        {
+          "resource_id": "a52d9ee6-8e25-405d-9f2b-d55f9e5ec308",
+          "mandays": 20,
+          "start_date": "2026-08-23",
+          "end_date": "2026-09-18"
+        }
+      ]
+    },
+    {
+      "id": "47ab0866-12da-4dfd-a7d6-05035a1ccd84",
+      "activity_id": "47ae13e3-d896-4d64-a223-8dc2e67b925f",
+      "remarks": "Lead: Jane Doe",
+      "allocations": [
+        {
+          "resource_id": "074d2073-4903-423f-b07d-9b46da39e96c",
+          "mandays": 10,
+          "start_date": "2026-07-19",
+          "end_date": "2026-07-31"
+        }
+      ]
+    },
+    {
+      "id": "59e91c49-3522-401d-aca2-39636d4c2c7b",
+      "activity_id": "b1d7b56d-0cd3-4d07-9829-3b9602f4b230",
+      "remarks": "Lead: Jane Doe | Joint with Olu Ibrahim (equal split)",
+      "allocations": [
+        {
+          "resource_id": "074d2073-4903-423f-b07d-9b46da39e96c",
+          "mandays": 10.0,
+          "start_date": "2026-08-02",
+          "end_date": "2026-08-14"
+        },
+        {
+          "resource_id": "af8c5c70-634f-4e2b-8655-3d912f3ac7fd",
+          "mandays": 10.0,
+          "start_date": "2026-08-02",
+          "end_date": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "id": "97dba4f2-5277-46bd-9700-89bc50af7154",
+      "activity_id": "d212d263-19f5-4e67-b831-9b338c033aba",
+      "remarks": "Lead: Jane Doe",
+      "allocations": [
+        {
+          "resource_id": "074d2073-4903-423f-b07d-9b46da39e96c",
+          "mandays": 15,
+          "start_date": "2026-08-16",
+          "end_date": "2026-09-04"
+        }
+      ]
+    },
+    {
+      "id": "1bedde66-2b5c-425e-a46e-402ac6a3fb68",
+      "activity_id": "1be794f6-cb8c-46c1-873e-41c557766447",
+      "remarks": "Lead: Jane Doe | Joint with Olu Ibrahim (equal split)",
+      "allocations": [
+        {
+          "resource_id": "074d2073-4903-423f-b07d-9b46da39e96c",
+          "mandays": 10.0,
+          "start_date": "2026-09-06",
+          "end_date": "2026-09-18"
+        },
+        {
+          "resource_id": "af8c5c70-634f-4e2b-8655-3d912f3ac7fd",
+          "mandays": 10.0,
+          "start_date": "2026-09-06",
+          "end_date": "2026-09-18"
+        }
+      ]
+    },
+    {
+      "id": "e9a746a2-6fb6-4ee2-9c16-ba4f53db9e7a",
+      "activity_id": "007d63be-8a98-4dce-8b8f-9100bfe9ea88",
+      "remarks": "Lead: Jane Doe",
+      "allocations": [
+        {
+          "resource_id": "074d2073-4903-423f-b07d-9b46da39e96c",
+          "mandays": 15,
+          "start_date": "2026-09-20",
+          "end_date": "2026-10-09"
+        }
+      ]
+    }
+  ],
+  "blockers": []
+}

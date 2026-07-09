@@ -1,0 +1,825 @@
+{
+  "settings": {
+    "scopes": [
+      {
+        "name": "Capability Analysis",
+        "color": "#3b82f6"
+      },
+      {
+        "name": "Gap Analysis",
+        "color": "#8b5cf6"
+      },
+      {
+        "name": "Gap Implementation",
+        "color": "#f59e0b"
+      },
+      {
+        "name": "Test",
+        "color": "#ef4444"
+      },
+      {
+        "name": "Roll Out",
+        "color": "#10b981"
+      },
+      {
+        "name": "Analytics",
+        "color": "#06b6d4"
+      }
+    ],
+    "statuses": [
+      "Not Started",
+      "In Progress",
+      "Done",
+      "Blocked"
+    ],
+    "priorities": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "person_colors": [
+      {
+        "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+        "color": "#3b82f6"
+      },
+      {
+        "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+        "color": "#ef4444"
+      },
+      {
+        "resource_id": "9dcd2e02-347b-4a94-ba6b-040d6dfd0419",
+        "color": "#10b981"
+      },
+      {
+        "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+        "color": "#f59e0b"
+      },
+      {
+        "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+        "color": "#8b5cf6"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+      "name": "You",
+      "location": "Kuala Lumpur",
+      "timezone": "GMT+8",
+      "skills": "Industry Knowledge; Software Knowledge; Market Knowledge; Contract Negotiation; Design Thinking",
+      "interests": "Project Lead",
+      "remarks": "Project Lead (Me)"
+    },
+    {
+      "id": "9dcd2e02-347b-4a94-ba6b-040d6dfd0419",
+      "name": "Olu",
+      "location": "Kuala Lumpur",
+      "timezone": "GMT+8",
+      "skills": "Software Knowledge; Market Knowledge; Contract Negotiation; Design Thinking",
+      "interests": "Big picture, wants more technical exposure",
+      "remarks": "Idea-oriented, sticks to normal hours"
+    },
+    {
+      "id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+      "name": "Priya",
+      "location": "Bangalore",
+      "timezone": "GMT+5:30",
+      "skills": "Development; Testing; Deployment",
+      "interests": "Detail-oriented, wants more business exposure",
+      "remarks": "Technical background, prefers early start"
+    },
+    {
+      "id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+      "name": "Morgan",
+      "location": "Kuala Lumpur",
+      "timezone": "GMT+8",
+      "skills": "Design Thinking; Development; Deployment",
+      "interests": "Innovative, wants more testing experience",
+      "remarks": "Flexible hours, best-solution oriented"
+    },
+    {
+      "id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+      "name": "Jane",
+      "location": "Kuala Lumpur",
+      "timezone": "GMT+8",
+      "skills": "Data Analysis; Reporting; ETL Design; SQL",
+      "interests": "Wants team overlap + leadership opportunity",
+      "remarks": "New joiner - Data Analyst, balanced business+technical"
+    }
+  ],
+  "activities": [
+    {
+      "id": "4aab77f3-1764-4387-926c-e886b7d445ea",
+      "name": "Requirements Analysis",
+      "scope": "Capability Analysis",
+      "status": "Not Started",
+      "priority": "High",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "11f16a30-f091-45a2-a57b-46baf095e255",
+      "name": "Market Research",
+      "scope": "Capability Analysis",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "d564e34d-36e5-47ba-ac16-56c545f56607",
+      "name": "Deep Dive",
+      "scope": "Capability Analysis",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "d2158558-9758-49c7-927b-a4c3260f2394",
+      "name": "Vendor/Package Selection",
+      "scope": "Capability Analysis",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "e90995ab-76ab-4b61-8bd0-1bc37d2636cf",
+      "name": "Contract and Procurement",
+      "scope": "Capability Analysis",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "3d180c6f-032f-486b-93ad-b54f304a8077",
+      "name": "Evaluate and Impact Assess Gaps",
+      "scope": "Gap Analysis",
+      "status": "Not Started",
+      "priority": "High",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "6e930e52-02a0-4fbc-ba1e-83639e8fc9a1",
+      "name": "Design Solution",
+      "scope": "Gap Implementation",
+      "status": "Not Started",
+      "priority": "High",
+      "pct_complete": 0,
+      "remarks": "Increased from 40 MD due to new requirements for 8 reports (2 simple + 6 complex)"
+    },
+    {
+      "id": "873f0bb4-3e2e-4d57-8e0d-7a29b9ef3061",
+      "name": "Review Design",
+      "scope": "Gap Implementation",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "2bd719a1-b768-472c-8c67-a17c02c30313",
+      "name": "Sign Off Design",
+      "scope": "Gap Implementation",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "3c80007a-9fe3-4130-9be6-fce13aa130a9",
+      "name": "Implement in SW Package",
+      "scope": "Gap Implementation",
+      "status": "Not Started",
+      "priority": "High",
+      "pct_complete": 0,
+      "remarks": "Increased from 80 MD due to new requirements for 8 reports"
+    },
+    {
+      "id": "ce1dbdb1-ac8e-412b-9931-a13ff46187d6",
+      "name": "Prepare Test Approach",
+      "scope": "Test",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "a4aed92c-9b8b-41c8-8112-dbee99504729",
+      "name": "Prepare Test Cases",
+      "scope": "Test",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": "Increased from 20 MD due to test case prep for 8 reports"
+    },
+    {
+      "id": "7e5540ef-0487-4dcb-9421-140b03fde1a1",
+      "name": "Prepare Test Data",
+      "scope": "Test",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "dfc3a14d-8e51-40f7-9873-ac92e18f7c49",
+      "name": "Test Execution",
+      "scope": "Test",
+      "status": "Not Started",
+      "priority": "High",
+      "pct_complete": 0,
+      "remarks": "Increased from 40 MD due to test execution for 8 reports"
+    },
+    {
+      "id": "8b2a55bc-40b1-45af-98fd-cd8afab87b26",
+      "name": "Bug Fixes",
+      "scope": "Test",
+      "status": "Not Started",
+      "priority": "High",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "0bcc9ea9-ac54-470c-9da7-89b7f8696aa3",
+      "name": "Test Completion Report",
+      "scope": "Test",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "43c7825b-01f9-4ae9-9fa7-fa39b43d14cc",
+      "name": "Deployment Preparation",
+      "scope": "Roll Out",
+      "status": "Not Started",
+      "priority": "High",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "5fdfffca-13bd-42ed-a795-a7658baadad4",
+      "name": "Deployment Execution",
+      "scope": "Roll Out",
+      "status": "Not Started",
+      "priority": "High",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "3b7f5b99-aede-45b2-b084-43aefb46b473",
+      "name": "Post-Deployment Testing",
+      "scope": "Roll Out",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "c39a443c-c55c-4adc-8d20-5b1535c47d56",
+      "name": "Post-Deployment Support",
+      "scope": "Roll Out",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "4b16e9d3-1e31-4d0b-9c01-f776ed28483e",
+      "name": "Provision Data Basis",
+      "scope": "Analytics",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    },
+    {
+      "id": "ef413cd7-4b0a-4181-a184-e00c5dfa5733",
+      "name": "Add User Access",
+      "scope": "Analytics",
+      "status": "Done",
+      "priority": "Medium",
+      "pct_complete": 100,
+      "remarks": "Completed per Morgan's week-of-24May update"
+    },
+    {
+      "id": "4a042de3-c23f-43e6-b4f2-60fa2fef5d7a",
+      "name": "Install Analytics Tools",
+      "scope": "Analytics",
+      "status": "In Progress",
+      "priority": "Medium",
+      "pct_complete": 50,
+      "remarks": "Behind schedule - struggled to get database admin time"
+    },
+    {
+      "id": "c6ec1aae-2207-4d69-aa1d-f19a10337696",
+      "name": "Test Connections & Pull Data In",
+      "scope": "Analytics",
+      "status": "Not Started",
+      "priority": "Medium",
+      "pct_complete": 0,
+      "remarks": ""
+    }
+  ],
+  "assignments": [
+    {
+      "id": "0e349bf3-eb12-4d4d-9fc7-7432efab53ed",
+      "activity_id": "4aab77f3-1764-4387-926c-e886b7d445ea",
+      "remarks": "Lead: You",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 5,
+          "start_date": "2026-02-15",
+          "end_date": "2026-02-20"
+        }
+      ]
+    },
+    {
+      "id": "8a48ae56-c47d-4c9d-8d84-9c920527e115",
+      "activity_id": "11f16a30-f091-45a2-a57b-46baf095e255",
+      "remarks": "Lead: You | Pairing Jane for exposure (new joiner)",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 5.0,
+          "start_date": "2026-02-22",
+          "end_date": "2026-02-27"
+        },
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 5.0,
+          "start_date": "2026-02-22",
+          "end_date": "2026-02-27"
+        }
+      ]
+    },
+    {
+      "id": "07943811-1302-414f-bf18-339d46be2d7d",
+      "activity_id": "d564e34d-36e5-47ba-ac16-56c545f56607",
+      "remarks": "Lead: You | Software Knowledge required",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 10.0,
+          "start_date": "2026-03-08",
+          "end_date": "2026-03-20"
+        },
+        {
+          "resource_id": "9dcd2e02-347b-4a94-ba6b-040d6dfd0419",
+          "mandays": 10.0,
+          "start_date": "2026-03-08",
+          "end_date": "2026-03-20"
+        }
+      ]
+    },
+    {
+      "id": "58339dc3-df67-47cc-a9e6-9054e5123c01",
+      "activity_id": "d2158558-9758-49c7-927b-a4c3260f2394",
+      "remarks": "Lead: You",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 4.0,
+          "start_date": "2026-03-22",
+          "end_date": "2026-03-26"
+        },
+        {
+          "resource_id": "9dcd2e02-347b-4a94-ba6b-040d6dfd0419",
+          "mandays": 4.0,
+          "start_date": "2026-03-22",
+          "end_date": "2026-03-26"
+        }
+      ]
+    },
+    {
+      "id": "7ea889b9-816b-47f1-8954-15a769d7012c",
+      "activity_id": "e90995ab-76ab-4b61-8bd0-1bc37d2636cf",
+      "remarks": "Lead: You",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 4.0,
+          "start_date": "2026-03-29",
+          "end_date": "2026-04-02"
+        },
+        {
+          "resource_id": "9dcd2e02-347b-4a94-ba6b-040d6dfd0419",
+          "mandays": 4.0,
+          "start_date": "2026-03-29",
+          "end_date": "2026-04-02"
+        }
+      ]
+    },
+    {
+      "id": "d92fefb2-5b76-48d9-b660-a9076d8df8ad",
+      "activity_id": "3d180c6f-032f-486b-93ad-b54f304a8077",
+      "remarks": "Lead: You | Jane: business exposure, you cover Industry Knowledge",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 10.0,
+          "start_date": "2026-04-05",
+          "end_date": "2026-04-17"
+        },
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 10.0,
+          "start_date": "2026-04-05",
+          "end_date": "2026-04-17"
+        }
+      ]
+    },
+    {
+      "id": "8b2e18c1-545b-4437-b5ee-be5f9ba9f04b",
+      "activity_id": "6e930e52-02a0-4fbc-ba1e-83639e8fc9a1",
+      "remarks": "Lead: You | All 3 Design Thinking skills",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 15.34,
+          "start_date": "2026-05-03",
+          "end_date": "2026-06-01"
+        },
+        {
+          "resource_id": "9dcd2e02-347b-4a94-ba6b-040d6dfd0419",
+          "mandays": 15.33,
+          "start_date": "2026-05-03",
+          "end_date": "2026-06-01"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 15.33,
+          "start_date": "2026-05-03",
+          "end_date": "2026-06-01"
+        }
+      ]
+    },
+    {
+      "id": "2205540d-da81-4332-b187-74b11a4702bd",
+      "activity_id": "873f0bb4-3e2e-4d57-8e0d-7a29b9ef3061",
+      "remarks": "Lead: You",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 1.0,
+          "start_date": "2026-05-24",
+          "end_date": "2026-05-25"
+        },
+        {
+          "resource_id": "9dcd2e02-347b-4a94-ba6b-040d6dfd0419",
+          "mandays": 1.0,
+          "start_date": "2026-05-24",
+          "end_date": "2026-05-25"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 1.0,
+          "start_date": "2026-05-24",
+          "end_date": "2026-05-25"
+        }
+      ]
+    },
+    {
+      "id": "65fed3ff-4714-4aeb-b824-05cfbc15bc16",
+      "activity_id": "2bd719a1-b768-472c-8c67-a17c02c30313",
+      "remarks": "Lead: You",
+      "allocations": [
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 1,
+          "start_date": "2026-05-27",
+          "end_date": "2026-05-27"
+        }
+      ]
+    },
+    {
+      "id": "85e51c74-3efe-4184-91dd-7b36eb261ae4",
+      "activity_id": "3c80007a-9fe3-4130-9be6-fce13aa130a9",
+      "remarks": "Lead: Priya | Jane: ETL/dev experience contribution",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 33.34,
+          "start_date": "2026-05-31",
+          "end_date": "2026-07-16"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 33.33,
+          "start_date": "2026-05-31",
+          "end_date": "2026-07-16"
+        },
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 33.33,
+          "start_date": "2026-05-31",
+          "end_date": "2026-07-16"
+        }
+      ]
+    },
+    {
+      "id": "16b76519-9af9-4f57-848c-1ad6c4c752b5",
+      "activity_id": "ce1dbdb1-ac8e-412b-9931-a13ff46187d6",
+      "remarks": "Lead: Priya | Morgan: wants testing exposure",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 5.0,
+          "start_date": "2026-05-31",
+          "end_date": "2026-06-05"
+        },
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 5.0,
+          "start_date": "2026-05-31",
+          "end_date": "2026-06-05"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 5.0,
+          "start_date": "2026-05-31",
+          "end_date": "2026-06-05"
+        }
+      ]
+    },
+    {
+      "id": "14026d70-9dd5-4cb2-9432-489011b0b5f3",
+      "activity_id": "a4aed92c-9b8b-41c8-8112-dbee99504729",
+      "remarks": "Lead: Priya | Morgan: testing exposure",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 7.8,
+          "start_date": "2026-06-14",
+          "end_date": "2026-06-24"
+        },
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 7.8,
+          "start_date": "2026-06-14",
+          "end_date": "2026-06-24"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 7.8,
+          "start_date": "2026-06-14",
+          "end_date": "2026-06-24"
+        }
+      ]
+    },
+    {
+      "id": "cfc3a851-9bd8-448f-9282-0144a182529c",
+      "activity_id": "7e5540ef-0487-4dcb-9421-140b03fde1a1",
+      "remarks": "Lead: Jane | Jane leads (data/SQL expertise)",
+      "allocations": [
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 6.0,
+          "start_date": "2026-07-09",
+          "end_date": "2026-07-16"
+        },
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 6.0,
+          "start_date": "2026-07-09",
+          "end_date": "2026-07-16"
+        }
+      ]
+    },
+    {
+      "id": "a2e1382c-19b5-4606-b381-b43c7395c1c1",
+      "activity_id": "dfc3a14d-8e51-40f7-9873-ac92e18f7c49",
+      "remarks": "Lead: Priya",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 21.34,
+          "start_date": "2026-07-27",
+          "end_date": "2026-08-25"
+        },
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 21.33,
+          "start_date": "2026-07-27",
+          "end_date": "2026-08-25"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 21.33,
+          "start_date": "2026-07-27",
+          "end_date": "2026-08-25"
+        }
+      ]
+    },
+    {
+      "id": "6b9c010b-7377-4f4b-9a61-cd565b82d955",
+      "activity_id": "8b2a55bc-40b1-45af-98fd-cd8afab87b26",
+      "remarks": "Lead: Priya",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 20.0,
+          "start_date": "2026-07-27",
+          "end_date": "2026-08-21"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 20.0,
+          "start_date": "2026-07-27",
+          "end_date": "2026-08-21"
+        }
+      ]
+    },
+    {
+      "id": "b2e43f42-89d1-4813-8b10-04ebdf186ac1",
+      "activity_id": "0bcc9ea9-ac54-470c-9da7-89b7f8696aa3",
+      "remarks": "Lead: Jane | Jane leads (reporting expertise)",
+      "allocations": [
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 1.0,
+          "start_date": "2026-09-08",
+          "end_date": "2026-09-08"
+        },
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 1.0,
+          "start_date": "2026-09-08",
+          "end_date": "2026-09-08"
+        }
+      ]
+    },
+    {
+      "id": "dedae23b-0dfd-44ab-beb1-ff44be33aa4b",
+      "activity_id": "43c7825b-01f9-4ae9-9fa7-fa39b43d14cc",
+      "remarks": "Lead: Priya",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 5.0,
+          "start_date": "2026-09-08",
+          "end_date": "2026-09-14"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 5.0,
+          "start_date": "2026-09-08",
+          "end_date": "2026-09-14"
+        }
+      ]
+    },
+    {
+      "id": "4c01ddd5-ad5b-4fee-8c2a-a81dfcda1770",
+      "activity_id": "5fdfffca-13bd-42ed-a795-a7658baadad4",
+      "remarks": "Lead: Priya",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 4.0,
+          "start_date": "2026-09-14",
+          "end_date": "2026-09-17"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 4.0,
+          "start_date": "2026-09-14",
+          "end_date": "2026-09-17"
+        }
+      ]
+    },
+    {
+      "id": "e67d5a3a-bbd0-43c7-b841-a83dac3de2a0",
+      "activity_id": "3b7f5b99-aede-45b2-b084-43aefb46b473",
+      "remarks": "Lead: Priya",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 2.0,
+          "start_date": "2026-09-20",
+          "end_date": "2026-09-22"
+        },
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 2.0,
+          "start_date": "2026-09-20",
+          "end_date": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "id": "23de7354-8a6d-486f-8cac-dddb1ad72d48",
+      "activity_id": "c39a443c-c55c-4adc-8d20-5b1535c47d56",
+      "remarks": "Lead: Priya",
+      "allocations": [
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 5.0,
+          "start_date": "2026-09-23",
+          "end_date": "2026-09-29"
+        },
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 5.0,
+          "start_date": "2026-09-23",
+          "end_date": "2026-09-29"
+        },
+        {
+          "resource_id": "1617bfbb-a0c9-42c5-ab23-ad4a32b05323",
+          "mandays": 5.0,
+          "start_date": "2026-09-23",
+          "end_date": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "id": "4b3304a7-88ae-4080-af44-a25096c66e72",
+      "activity_id": "4b16e9d3-1e31-4d0b-9c01-f776ed28483e",
+      "remarks": "Lead: Jane | Jane leads (data work)",
+      "allocations": [
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 2.5,
+          "start_date": "2026-05-11",
+          "end_date": "2026-05-13"
+        },
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 2.5,
+          "start_date": "2026-05-11",
+          "end_date": "2026-05-13"
+        }
+      ]
+    },
+    {
+      "id": "ade46afe-a350-4aa5-a373-717bc2dfff10",
+      "activity_id": "ef413cd7-4b0a-4181-a184-e00c5dfa5733",
+      "remarks": "Lead: Morgan | Completed - Morgan reported done",
+      "allocations": [
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 1.5,
+          "start_date": "2026-05-18",
+          "end_date": "2026-05-26"
+        },
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 1.5,
+          "start_date": "2026-05-18",
+          "end_date": "2026-05-26"
+        }
+      ]
+    },
+    {
+      "id": "02ef6326-be0c-4c64-86b3-1a4a7b45b6e4",
+      "activity_id": "4a042de3-c23f-43e6-b4f2-60fa2fef5d7a",
+      "remarks": "Lead: Morgan | Behind - DB admin delays",
+      "allocations": [
+        {
+          "resource_id": "2bd46462-c63c-441e-b92b-f06ddfdf79a2",
+          "mandays": 2.5,
+          "start_date": "2026-05-25",
+          "end_date": "2026-05-27"
+        },
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 2.5,
+          "start_date": "2026-05-25",
+          "end_date": "2026-05-27"
+        }
+      ]
+    },
+    {
+      "id": "088771d6-1fac-43d3-840c-665590ffd5c3",
+      "activity_id": "c6ec1aae-2207-4d69-aa1d-f19a10337696",
+      "remarks": "Lead: Jane",
+      "allocations": [
+        {
+          "resource_id": "3ce27936-d1c6-4821-bfd6-afe431333ba9",
+          "mandays": 2.0,
+          "start_date": "2026-06-01",
+          "end_date": "2026-06-02"
+        },
+        {
+          "resource_id": "b85976fa-30e2-475c-9687-0ac93fab9a87",
+          "mandays": 2.0,
+          "start_date": "2026-06-01",
+          "end_date": "2026-06-02"
+        }
+      ]
+    }
+  ],
+  "blockers": [
+    {
+      "id": "cd7e9beb-6e18-4e04-aaad-3d79821eaef8",
+      "name": "Database Admin Availability",
+      "start_date": "2026-05-18",
+      "end_date": "2026-05-22",
+      "remarks": "Client DB admin scheduling caused delays - per Morgan's week-24-May update"
+    }
+  ]
+}
